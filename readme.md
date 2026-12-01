@@ -1,18 +1,8 @@
-## Please leave a review if you like the product!!
 
-### Transparent Shell Theme - A Simple GNOME Shell Theme
 
+### Dark Liquid Glass Shell Theme - A Simple GNOME Shell Theme
 Enhance your desktop with this clean and simple theme for GNOME Shell. Designed for users who appreciate minimalism, this theme provides a straightforward, lightweight, and distraction-free experience, allowing you to focus on your work.
-
 It offers a clean aesthetic that integrates seamlessly with your GNOME desktop environment, providing a polished look without unnecessary clutter.
-
-### Support the Developer
-This theme is completely free! because I believe open source should stay open, not locked behind a paywall.
-
-**Ko-fi:** [https://ko-fi.com/madcap08/](https://ko-fi.com/madcap08/)
-
-Thank you! Your support truly makes a difference! ❤️
----
 
 ### Installation Guide
 
